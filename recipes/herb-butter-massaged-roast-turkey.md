@@ -10,8 +10,8 @@
 ### Combined Ingredients list for Shopping (to make shopping easier)
 
 * 1 (12 pound) whole turkey, neck and  giblets reserved
-* 3 tbsp tsp kosher salt
-* 3 tbsp ground black pepper
+* 1 tbsp + 1 1/4 tsp kosher salt (1 tbsp for the turkey, 1 1/4 tsp for the herb butter)
+* 1 tbsp + 1 tsp ground black pepper
 * 1 tbsp + 1 tsp poultry seasoning
 * 2 onions, coarsely chopped
 * 3 ribs celery, coarsely chopped
@@ -39,7 +39,7 @@
 - 1 tsp fresh ground black pepper
 - 1 tsp poultry seasoning
 - 1 tsp lemon zest
-- 1 1/4 tsp salt (see tip about salt)
+- 1 tsp salt (+ 1/4 tsp more if using unsalted butter, see the dry seasonings step)
 - about 1 tsp of chopped rosemary (or any spices you like)
 - 2 cloves of fresh garlic, crushed
 
@@ -48,7 +48,7 @@
 *Does NOT include herb better recipe ingredients*
 
 * 1 (12 pound) highest quality whole turkey, neck and giblets included
-* 2 tablespoons kosher salt
+* 1 tablespoon kosher salt
 * 1 tablespoon ground black pepper
 * 1 tablespoon poultry seasoning
 * 2 onions, coarsely chopped
@@ -105,7 +105,7 @@ Ingredients not from the bird **marked in bold.**
 - 1 tsp fresh ground black pepper
 - 1 tsp poultry seasoning
 - 1 tsp lemon zest
-- 1 1/4 tsp salt (see tip about salt)
+- 1 tsp salt (+ 1/4 tsp more if using unsalted butter, see the dry seasonings step)
 - about 1 tsp of chopped rosemary (or any spices you like)
 - 2 cloves of fresh garlic, crushed
 
@@ -113,7 +113,7 @@ Ingredients not from the bird **marked in bold.**
 
 - Put **1 stick of unsalted butter (1/2 cup)** out on the counter for at least 8 hours to soften, or you can use the trick with a hot empty cup or mug put over the stick of butter to speed up the softening process. Soften at room temperature enough to mix
 - Use a mortar and pestle to crush up **2 cloves of garlic **
-- Mix together the dry seasonings together: **1 tsp each of salt, pepper, and poultry seasoning**
+- Mix together the dry seasonings: **1 tsp each of salt, pepper, and poultry seasoning**. **If your butter is unsalted, add an extra 1/4 tsp salt here** (1 1/4 tsp total). If it is salted, use just 1 tsp.
 - Blend the garlic with the butter
 - Add dry seasonings and keep mixing
 - Add lemon zest and rosemary and mix it all together
@@ -127,7 +127,7 @@ Ingredients not from the bird **marked in bold.**
 - Calculate how early to wake up in order to get the turkey into the oven. Give yourself an hour, plus 18 minutes per pound of turkey, plus 45 minutes for the bird to rest before the meal is served. *Write down the weight of the bird from the package somewhere safe*
 - pick out the roasting pan
 - rough cut up the vegetable medley: 2 onions, 2-3 carrots, 2-3 sticks of celery. Toss together in a bowl. Make enough of the mix of equal parts celery, carrot, and onion to cover the bottom of the roasting pan and make a nice mound for the turkey to perch on.
-- Mix **2 tablespoons salt**, **1 tablespoon ground black pepper**, and **1 tbsp poultry seasoning** in a small bowl to create **3 tbsp turkey dry seasoning mixture**.
+- Mix **1 tablespoon salt**, **1 tablespoon ground black pepper**, and **1 tablespoon poultry seasoning** in a small bowl to create **3 tbsp turkey dry seasoning mixture**.
 - set out any other tools you'll need tomorrow, making sure they are clean and sharp and ready.
 
 ## Instructions the morning of the meal
@@ -182,7 +182,7 @@ Ingredients not from the bird **marked in bold.**
 
 ### Tips and Tricks
 
-- I sometimes use salted butter instead of unsalted. According to the internet, a stick of salted butter has about 1/4 tsp more of salt than a stick of unsalted butter, so I adjust the recipe accordingly.
+- Salted vs. unsalted butter: the herb butter is written for unsalted butter, which needs 1 1/4 tsp salt. A stick of salted butter already has roughly 1/4 tsp of salt, so skip the extra 1/4 tsp and use 1 tsp. The salt step is in the herb butter instructions above.
 - The key to remember with salt is that it will impact how much salt is used in the gravy later on, as it melts and falls into the drippings in the pan.
 - Hold back about 1/3 of the dry seasoning mix for later to add once the aluminum foil is removed to give a pepper crusted taste. (This was a mistake I made one year when I forgot to sprinkle it on top of the buttered skin before adding aluminum foil)
 - Do not use a knife to cut under the skin, use a spoon or spatula or something dull so as to not puncture the skin.
